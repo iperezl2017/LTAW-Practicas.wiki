@@ -6,7 +6,9 @@
 4. Enlaces
 5. Licencia
 # CV
+Aqui va el curriculim
 # Descripción técnica
-# Prácticas 
+mi pc gamer
 # Enlaces
+enlaces a la wiki y demas
 # Licencia
