@@ -7,9 +7,17 @@
 # CV
 ## Datos Personales
 * Nombre: Iván Pérez Lorenzo
-* Edad: 22 años
+* Fecha de nacimiento: 12/06/1999
+## Estudios
+* Bachillerato de Ciencias Naturales
+* Ingeniería en Sistemas Audiovisuales y Multimedia
+## Idiomas
+* Español
+* Inglés B1
 # Descripción técnica
 Grafica bien fachera
 # Enlaces
-enlaces a la wiki y demas
+* Mi Github: [iperezl2017](https://github.com/iperezl2017)
+* Github del profesor: [Obijuan](https://github.com/Obijuan)
 # Licencia
+![](https://raw.githubusercontent.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas/main/P0/attribution-share-alike-creative-commons-license.png)
