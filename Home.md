@@ -5,9 +5,11 @@
 3. [Enlaces](https://github.com/iperezl2017/LTAW-Practicas/wiki#Enlaces)
 4. [Licencia](https://github.com/iperezl2017/LTAW-Practicas/wiki#Licencia)
 # CV
-Aqui va el curriculim
+## Datos Personales
+* Nombre: Iván Pérez Lorenzo
+* Edad: 22 años
 # Descripción técnica
-mi pc gamer
+Grafica bien fachera
 # Enlaces
 enlaces a la wiki y demas
 # Licencia
