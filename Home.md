@@ -20,6 +20,6 @@
 | i5 pa generación | NVIDIA 1050 Ti | 16 GB | Windows 10|
 # Enlaces
 * **Mi Github: [iperezl2017](https://github.com/iperezl2017)**
-* ** Github del profesor: [Obijuan](https://github.com/Obijuan)**
+* **Github del profesor: [Obijuan](https://github.com/Obijuan)**
 # Licencia
 ![](https://raw.githubusercontent.com/RaulMesoneroFernandezz/2020-2021-LTAW-Practicas/main/P0/attribution-share-alike-creative-commons-license.png)
