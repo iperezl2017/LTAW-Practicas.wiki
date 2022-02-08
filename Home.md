@@ -15,11 +15,9 @@
 * Español
 * Inglés B1
 # Descripción técnica
-|------------------|----------------|-------|-----------|
 |    Procesador    |    Gráfica     | M.RAM |    S.O    |
 |------------------|----------------|-------|-----------|
 | i5 pa generación | NVIDIA 1050 Ti | 16 GB | Windows 10|
-|------------------|----------------|-------|-----------|
 # Enlaces
 * Mi Github: [iperezl2017](https://github.com/iperezl2017)
 * Github del profesor: [Obijuan](https://github.com/Obijuan)
