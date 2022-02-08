@@ -15,7 +15,10 @@
 * Español
 * Inglés B1
 # Descripción técnica
-Grafica bien fachera
+* Windows 10
+* Gráfica NVIDIA 1050 Ti
+* 16 GB RAM
+* Procesador i5 9a generación
 # Enlaces
 * Mi Github: [iperezl2017](https://github.com/iperezl2017)
 * Github del profesor: [Obijuan](https://github.com/Obijuan)
